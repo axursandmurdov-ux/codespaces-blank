@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Matching Game</title>
+    <link rel="stylesheet" href="memory-style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Memory Matching Game</h1>
+        
+        <div class="stats-board">
+            <div class="stat-item">
+                <span class="label">⏱️ Time:</span>
+                <span id="timer">0:00</span>
+            </div>
+            <div class="stat-item">
+                <span class="label">🎯 Tries:</span>
+                <span id="tries">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="label">🎲 Matches:</span>
+                <span id="matches">0/8</span>
+            </div>
+        </div>
+
+        <div class="game-grid" id="gameGrid"></div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">🎮 Start Game</button>
+            <button id="resetBtn" class="btn btn-secondary">🔄 Reset</button>
+            <div id="gameStatus" class="game-status"></div>
+        </div>
+
+        <div class="leaderboard-section">
+            <h2>🏆 Leaderboard</h2>
+            <div class="leaderboard">
+                <div id="leaderboardList" class="leaderboard-list">
+                    <p class="empty-list">No scores yet. Start playing!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="memory-game.js"></script>
+</body>
+</html>
